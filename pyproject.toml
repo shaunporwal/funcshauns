@@ -5,7 +5,7 @@ description = "My Python functions"
 authors = [
     {name = "Shaun Porwal", email = "shaun.porwal@gmail.com"}
 ]
-license = "LicenseRef-MITNC-1.0"
+license = "LicenseRef-MITNC-1.1"
 license-files = ["LICENSE"]
 readme = "README.md"
 requires-python = ">=3.9"
